@@ -435,6 +435,8 @@ class TestResetTargetsTheHeadingsTheShippedFilesHave(unittest.TestCase):
                 self.assertIn(anchor, block, f"the replacement for {filename} must keep the heading {anchor!r}")
 
 
+# setUp reads 04-job-evaluation.md, the personalised file a fork may keep untracked.
+@requires_files(SKILL_DIR / "04-job-evaluation.md")
 class TestResetRestoresEveryJobEvaluationValue(unittest.TestCase):
     """/reset profile must restore every value /setup writes into 04-job-evaluation.md.
 
