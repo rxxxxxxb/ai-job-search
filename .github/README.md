@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/rxxxxxxb/ai-job-search/actions/workflows/ci.yml"><img src="https://github.com/rxxxxxxb/ai-job-search/actions/workflows/ci.yml/badge.svg" alt="CI" height="20"></a>
   &nbsp;
-  <a href="https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/upstream-v2.1.0-2A9D8F?style=flat" alt="Based on upstream release v2.1.0" height="20"></a>
+  <a href="https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1"><img src="https://img.shields.io/badge/upstream-v2.2.1-2A9D8F?style=flat" alt="Based on upstream release v2.2.1" height="20"></a>
   &nbsp;
   <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/built_on-Claude_Code-2A9D8F?style=flat" alt="Built on Claude Code" height="20"></a>
   &nbsp;
